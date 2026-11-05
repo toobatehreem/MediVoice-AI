@@ -4,8 +4,6 @@
 
 MediVoice is a voice-and-image assistant that acts like a doctor. You describe your symptoms out loud and upload a photo. The app writes down what you said, looks at the image with a vision model and answers in a spoken voice.
 
-> ⚠️ **For learning purposes only.** This is not medical advice. Always see a qualified doctor.
-
 ## How it works
 
 | Step | Module | Service |
