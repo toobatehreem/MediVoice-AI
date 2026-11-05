@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Gradio
+.gradio/
+flagged/
+
+# Generated / test audio
+*.mp3
+*.wav
